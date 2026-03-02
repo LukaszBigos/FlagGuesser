@@ -7,6 +7,21 @@
 
 import SwiftUI
 
+struct LargeBlueTitle: ViewModifier {
+    func body(content: Content) -> some View {
+        content
+            .font(.largeTitle)
+            .foregroundColor(.blue)
+    }
+}
+
+extension View {
+    func largeBlueTitle() -> some View {
+        self.modifier(LargeBlueTitle())
+        
+    }
+}
+
 struct ContentView: View {
     
     @State private var countries = ["Estonia", "France", "Germany", "Ireland", "Italy", "Nigeria", "Poland", "Russia", "Spain", "UK", "US"].shuffled()
@@ -38,17 +53,14 @@ struct ContentView: View {
                         .foregroundStyle(.secondary)
                         .font(.subheadline.weight(.heavy))
                     Text(countries[correctAnswer])
-                        .font(.largeTitle.weight(.semibold))
+                        .largeBlueTitle()
                 }
                     
                     ForEach(0 ..< 3) { number in
                         Button {
                             flagTappped(number)
                         } label: {
-                            Image(countries[number])
-                                .renderingMode(.original)
-                                .clipShape(Capsule())
-                                .shadow(radius: 5)
+                            FlagImage(imageName: countries[number])
                         }
                     }
                 }
