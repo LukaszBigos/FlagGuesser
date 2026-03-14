@@ -6,6 +6,10 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		A57A1D8E2F65384B0046E032 /* SwiftFormat in Frameworks */ = {isa = PBXBuildFile; productRef = A57A1D8D2F65384B0046E032 /* SwiftFormat */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXFileReference section */
 		A5FCC4E72F4DCD9100FA348A /* GuessTheFlag.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = GuessTheFlag.app; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
@@ -23,6 +27,7 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				A57A1D8E2F65384B0046E032 /* SwiftFormat in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -65,6 +70,7 @@
 			);
 			name = GuessTheFlag;
 			packageProductDependencies = (
+				A57A1D8D2F65384B0046E032 /* SwiftFormat */,
 			);
 			productName = GuessTheFlag;
 			productReference = A5FCC4E72F4DCD9100FA348A /* GuessTheFlag.app */;
@@ -94,6 +100,9 @@
 			);
 			mainGroup = A5FCC4DE2F4DCD9100FA348A;
 			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				A57A1D8C2F65384B0046E032 /* XCRemoteSwiftPackageReference "SwiftFormat" */,
+			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = A5FCC4E82F4DCD9100FA348A /* Products */;
 			projectDirPath = "";
@@ -328,6 +337,25 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		A57A1D8C2F65384B0046E032 /* XCRemoteSwiftPackageReference "SwiftFormat" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/nicklockwood/SwiftFormat";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 0.60.1;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		A57A1D8D2F65384B0046E032 /* SwiftFormat */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = A57A1D8C2F65384B0046E032 /* XCRemoteSwiftPackageReference "SwiftFormat" */;
+			productName = SwiftFormat;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = A5FCC4DF2F4DCD9100FA348A /* Project object */;
 }
